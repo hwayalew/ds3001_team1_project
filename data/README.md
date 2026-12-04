@@ -12,3 +12,23 @@ For any data that cannot be committed, document:
 
 Do not commit private, restricted, or confidential data.
 
+## Project information
+
+- **Project title:** Using Online Customer Rating to Examine Restaurant Health Inspection Results
+- **Team members:** Raffaella Alpaca, Helen Ayalew, Angel Pavu
+- **Repository URL:** https://github.com/hwayalew/ds3001_team1_project
+
+## Repository structure
+
+```text
+.
+├── README.md
+├── notebook.ipynb
+├── final_report.docx
+├── README.md
+├── Fairfax_fallsChurch_inspection.ipynb
+└── data/
+    └── README.md
+    └── fairfax_falls_church_google_restaurants.csv
+    └── food_inspections_all.xlsx
+```
