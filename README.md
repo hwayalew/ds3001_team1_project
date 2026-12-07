@@ -13,6 +13,12 @@ Our goal for this project is to compare online customer ratings on restaurants w
 
 We got our data sets from Health Food Inspection Results with a total of 13,271 inspections across 3,840 restaurants and Google Reviews of restaurants in Fairfax County and Falls Church included 876 local restaurants listing.
 
+One of the main challenges of this project was combining two datasets that did not share a common identifier. We developed a matching process using restaurant names, addresses, and locations to create a reliable dataset for our analysis. We also incorporated additional features, such as the number of customer reviews, price categories, and previous inspection history.
+
+Throughout this project, we explored different machine learning techniques, including logistic regression, decision trees, and random forests, to understand which factors provide useful information about restaurant health inspection outcomes. We compared these models using different feature combinations and evaluation methods to better understand their strengths and limitations.
+
+Beyond predicting inspection outcomes, this project highlights the importance of understanding what online customer ratings actually represent. While customers may associate higher ratings with better overall restaurant quality, these ratings may not necessarily reflect food safety practices or compliance with health regulations.
+
 ## Repository structure
 
 ```text
